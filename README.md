@@ -19,7 +19,7 @@
 #### 🌱 My latest projects
 
 
-- [iloveitaly/terraform-starter-template](https://github.com/iloveitaly/terraform-starter-template) - 
+- [iloveitaly/terraform-starter-template](https://github.com/iloveitaly/terraform-starter-template) - Real-world, anonymized OpenTofu and Terraform starter templates and infrastructure examples
 - [iloveitaly/dokku-backup-heartbeat](https://github.com/iloveitaly/dokku-backup-heartbeat) - Dokku plugin that sends an HTTPS heartbeat notification after a successful datastore backup.
 - [iloveitaly/pytest-playwright-pause](https://github.com/iloveitaly/pytest-playwright-pause) - Pause Playwright tests before fixture teardown so the inspector still has a live page
 - [iloveitaly/open-in-editor](https://github.com/iloveitaly/open-in-editor) - Deterministic terminal file reference parser and vector-safe editor dispatcher
