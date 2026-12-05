@@ -19,9 +19,9 @@
 #### 🌱 My latest projects
 
 
+- [iloveitaly/rex-process-tree](https://github.com/iloveitaly/rex-process-tree) - Interactive fzf-style floating process tree viewer plugin for Rex terminal
 - [iloveitaly/terraform-starter-template](https://github.com/iloveitaly/terraform-starter-template) - Real-world, anonymized OpenTofu and Terraform starter templates and infrastructure examples
 - [iloveitaly/dokku-backup-heartbeat](https://github.com/iloveitaly/dokku-backup-heartbeat) - Dokku plugin that sends an HTTPS heartbeat notification after a successful datastore backup.
 - [iloveitaly/pytest-playwright-pause](https://github.com/iloveitaly/pytest-playwright-pause) - Pause Playwright tests before fixture teardown so the inspector still has a live page
 - [iloveitaly/open-in-editor](https://github.com/iloveitaly/open-in-editor) - Deterministic terminal file reference parser and vector-safe editor dispatcher
 - [iloveitaly/rex-extrakto](https://github.com/iloveitaly/rex-extrakto) - An idiomatic Rex plugin for fast, fuzzy terminal text extraction and copying
-- [iloveitaly/shadcn-apple-maps-address-autocomplete](https://github.com/iloveitaly/shadcn-apple-maps-address-autocomplete) - A ShadCN-compatible React component registry featuring Apple Maps Server API address autocomplete with beautiful, accessible UI styling integration.
