@@ -10,7 +10,7 @@
 
 
 - [How to Increase the macOS Terminal Device Limit](https://mikebian.co/how-to-increase-the-macos-terminal-device-limit/) (10 months ago)
-- [Why NetSuite and SalesForce Win](https://mikebian.co/why-netsuite-and-salesforce-win/) (10 months ago)
+- [Why NetSuite and SalesForce Win](https://mikebian.co/why-netsuite-and-salesforce-win/) (11 months ago)
 - [The Future and AI, Part 2](https://mikebian.co/the-future-and-ai-part-2/) (1 year ago)
 - [Using Git Worktrees for Parallel AI Agent Development](https://mikebian.co/using-git-worktrees-for-parallel-ai-agent-development/) (1 year ago)
 - [Execution Isn’t Everything](https://mikebian.co/execution-isnt-everything/) (2 years ago)
@@ -19,9 +19,9 @@
 #### 🌱 My latest projects
 
 
+- [iloveitaly/buzz-agent-annotate](https://github.com/iloveitaly/buzz-agent-annotate) - Keyboard-first line-by-line annotation plugin for Buzz Desktop channels, Solo chats, DMs, and threads.
 - [iloveitaly/rex-process-tree](https://github.com/iloveitaly/rex-process-tree) - Interactive fzf-style floating process tree viewer plugin for Rex terminal
 - [iloveitaly/terraform-starter-template](https://github.com/iloveitaly/terraform-starter-template) - Real-world, anonymized OpenTofu and Terraform starter templates and infrastructure examples
 - [iloveitaly/dokku-backup-heartbeat](https://github.com/iloveitaly/dokku-backup-heartbeat) - Dokku plugin that sends an HTTPS heartbeat notification after a successful datastore backup.
 - [iloveitaly/pytest-playwright-pause](https://github.com/iloveitaly/pytest-playwright-pause) - Pause Playwright tests before fixture teardown so the inspector still has a live page
 - [iloveitaly/open-in-editor](https://github.com/iloveitaly/open-in-editor) - Deterministic terminal file reference parser and vector-safe editor dispatcher
-- [iloveitaly/rex-extrakto](https://github.com/iloveitaly/rex-extrakto) - An idiomatic Rex plugin for fast, fuzzy terminal text extraction and copying
