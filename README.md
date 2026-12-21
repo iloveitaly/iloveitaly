@@ -19,9 +19,9 @@
 #### 🌱 My latest projects
 
 
+- [iloveitaly/githuber-md-llms](https://github.com/iloveitaly/githuber-md-llms) - WordPress companion plugin for WP Githuber MD that serves raw Markdown endpoints at /&lt;slug&gt;.md alongside /llms.txt and /llms-full.txt.
 - [iloveitaly/rex-antigravity-resume](https://github.com/iloveitaly/rex-antigravity-resume) - Automatic per-conversation Program Resume (OSC 7577) plugin for Antigravity CLI (agy) in Rex terminal
 - [iloveitaly/dbos-healthcheck](https://github.com/iloveitaly/dbos-healthcheck) - Lightweight HTTP healthcheck server for standalone DBOS background workers
 - [iloveitaly/buzz-agent-annotate](https://github.com/iloveitaly/buzz-agent-annotate) - Keyboard-first line-by-line annotation plugin for Buzz Desktop channels, Solo chats, DMs, and threads.
 - [iloveitaly/rex-process-tree](https://github.com/iloveitaly/rex-process-tree) - Interactive fzf-style floating process tree viewer plugin for Rex terminal
 - [iloveitaly/terraform-starter-template](https://github.com/iloveitaly/terraform-starter-template) - Real-world, anonymized OpenTofu and Terraform starter templates and infrastructure examples
-- [iloveitaly/dokku-backup-heartbeat](https://github.com/iloveitaly/dokku-backup-heartbeat) - Dokku plugin that sends an HTTPS heartbeat notification after a successful datastore backup.
