@@ -9,7 +9,7 @@
 #### 📜 My recent blog posts
 
 
-- [Putting Your iPhone on a Wireless Schedule](https://mikebian.co/putting-your-iphone-on-a-wireless-schedule/) (4 days ago)
+- [Putting Your iPhone on a Wireless Schedule](https://mikebian.co/putting-your-iphone-on-a-wireless-schedule/) (5 days ago)
 - [How to Increase the macOS Terminal Device Limit](https://mikebian.co/how-to-increase-the-macos-terminal-device-limit/) (10 months ago)
 - [Why NetSuite and SalesForce Win](https://mikebian.co/why-netsuite-and-salesforce-win/) (11 months ago)
 - [The Future and AI, Part 2](https://mikebian.co/the-future-and-ai-part-2/) (1 year ago)
@@ -19,9 +19,9 @@
 #### 🌱 My latest projects
 
 
-- [iloveitaly/ios-screentime-extraction](https://github.com/iloveitaly/ios-screentime-extraction) - 
+- [iloveitaly/rex-activitywatch](https://github.com/iloveitaly/rex-activitywatch) - Native Rex/Amber Lua plugin for ActivityWatch time tracking (focused panes &#43; event-driven agent spaces)
+- [iloveitaly/ios-screentime-extraction](https://github.com/iloveitaly/ios-screentime-extraction) - Export daily iPhone app and website Screen Time usage via Apple Shortcuts and sync from iCloud Drive into ActivityWatch.
 - [iloveitaly/githuber-md-llms](https://github.com/iloveitaly/githuber-md-llms) - WordPress companion plugin for WP Githuber MD that serves raw Markdown endpoints at /&lt;slug&gt;.md alongside /llms.txt and /llms-full.txt.
 - [iloveitaly/rex-antigravity-resume](https://github.com/iloveitaly/rex-antigravity-resume) - Automatic per-conversation Program Resume (OSC 7577) plugin for Antigravity CLI (agy) in Rex terminal
 - [iloveitaly/dbos-healthcheck](https://github.com/iloveitaly/dbos-healthcheck) - Lightweight HTTP healthcheck server for standalone DBOS background workers
 - [iloveitaly/buzz-agent-annotate](https://github.com/iloveitaly/buzz-agent-annotate) - Keyboard-first line-by-line annotation plugin for Buzz Desktop channels, Solo chats, DMs, and threads.
-- [iloveitaly/rex-process-tree](https://github.com/iloveitaly/rex-process-tree) - Interactive fzf-style floating process tree viewer plugin for Rex terminal
