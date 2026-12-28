@@ -9,7 +9,7 @@
 #### 📜 My recent blog posts
 
 
-- [Putting Your iPhone on a Wireless Schedule](https://mikebian.co/putting-your-iphone-on-a-wireless-schedule/) (5 days ago)
+- [Putting Your iPhone on a Wireless Schedule](https://mikebian.co/putting-your-iphone-on-a-wireless-schedule/) (6 days ago)
 - [How to Increase the macOS Terminal Device Limit](https://mikebian.co/how-to-increase-the-macos-terminal-device-limit/) (10 months ago)
 - [Why NetSuite and SalesForce Win](https://mikebian.co/why-netsuite-and-salesforce-win/) (11 months ago)
 - [The Future and AI, Part 2](https://mikebian.co/the-future-and-ai-part-2/) (1 year ago)
